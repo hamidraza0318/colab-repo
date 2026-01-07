@@ -1,0 +1,26 @@
+.aboutPage .col-md-3 {
+  background-color: #f8f9fa;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 12px;
+
+  /* Light card shadow */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.aboutPage .col-md-3:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+h5 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 14px;
+  color: #555;
+}
